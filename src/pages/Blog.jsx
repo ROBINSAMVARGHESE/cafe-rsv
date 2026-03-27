@@ -1,7 +1,7 @@
 import styled, { keyframes, createGlobalStyle } from "styled-components";
 import { useState } from "react";
 
-import coffee1 from "../assets/warm Cafe.webp";
+import coffee1 from "../assets/Warm Cafe.webp";
 import coffee2 from "../assets/Relaxing Outdoor Vibes.webp";
 import coffee3 from "../assets/Fresh Dessert Delight.webp";
 import coffee4 from "../assets/creamy cappuccino.webp";
